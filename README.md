@@ -1,21 +1,29 @@
-# 💫 About Me:
-👋 Hey, I'm Hussein!<br><br>I'm a passionate software engineering enthusiast who loves solving real-world problems with code. 💻<br>I enjoy building projects from the ground up — from logic to execution — and I’m always learning how to turn ideas into working products. 🚀<br><br>💡 About Me<br><br>🔭 I’m currently working on<br>Solving a challenging project problem using C++<br><br>👯 I’m looking to collaborate on<br>Building a big project with C++<br><br>🤝 I’m looking for help with<br>Developing a desktop app from scratch<br><br>🌱 I’m currently learning<br>Problem-solving techniques in C++<br><br>💬 Ask me about<br>How can we turn an idea into reality together<br><br>⚡ Fun fact<br>I build web pages with AI 🤖
+# Hussein Mohamed
 
+**Software developer based in Riyadh, Saudi Arabia · Hasko Website**
 
-## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hassendownloads@gmail.com) 
+I build websites for small businesses and restaurants. I’m working toward full-stack and mobile development, starting with the data behind an application. My public projects show how I approach that work in C++.
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=hussein-droid51&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=hussein-droid51&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=hussein-droid51&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## Hasko Website
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=hussein-droid51&theme=maroongold&no-frame=true&no-bg=true&margin-w=4)
+I help businesses present their services, menus, opening hours and contact options on a page customers can use from a phone. I also update existing pages and organize content for new sites.
 
----
-[![](https://visitcount.itsvg.in/api?id=hussein-droid51&icon=0&color=0)](https://visitcount.itsvg.in)
+أصمّم مواقع للمطاعم والمنشآت الصغيرة في السعودية. للتواصل، أرسل نبذة عن نشاطك والصفحات التي تحتاجها.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+[Email me about a project](mailto:hassendownloads@gmail.com) · [GitHub](https://github.com/hussein-droid51)
+
+## Selected learning projects
+
+| Project | What to look for |
+| --- | --- |
+| [Math Game](https://github.com/hussein-droid51/Math_Game) | How a quiz generates arithmetic questions, checks answers and totals the score |
+| [Rock, Paper, Scissors](https://github.com/hussein-droid51/Stonee-Paper-Scissor) | How round results become a match summary |
+| [Programming roadmap](https://github.com/hussein-droid51/Programming-Learning) | Early C++ exercises and my progress toward database applications |
+
+## Technical focus
+
+- **Programming** — C++, object-oriented design, algorithms and data structures
+- **Web and tools** — HTML, CSS, Git and GitHub
+- **Currently studying** — C#, .NET Framework, SQL Server and ADO.NET. I’m also learning REST API fundamentals.
+
+I’ve completed Courses 1–17 of Programming Advices. In **Course 18**, I’m learning how a C# application reads and updates SQL Server data.
