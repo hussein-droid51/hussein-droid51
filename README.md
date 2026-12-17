@@ -16,9 +16,9 @@ I help businesses present their services, menus, opening hours and contact optio
 
 | Project | What to look for |
 | --- | --- |
-| [Math Game](https://github.com/hussein-droid51/Math_Game) | How a quiz generates arithmetic questions, checks answers and totals the score |
-| [Rock, Paper, Scissors](https://github.com/hussein-droid51/Stonee-Paper-Scissor) | How round results become a match summary |
-| [Programming roadmap](https://github.com/hussein-droid51/Programming-Learning) | Early C++ exercises and my progress toward database applications |
+| [Math Game](https://github.com/hussein-droid51/cpp-math-quiz) | How a quiz generates arithmetic questions, checks answers and totals the score |
+| [Rock, Paper, Scissors](https://github.com/hussein-droid51/cpp-rock-paper-scissors) | How round results become a match summary |
+| [Programming roadmap](https://github.com/hussein-droid51/programming-advices-roadmap) | Early C++ exercises and my progress toward database applications |
 
 ## Technical focus
 
